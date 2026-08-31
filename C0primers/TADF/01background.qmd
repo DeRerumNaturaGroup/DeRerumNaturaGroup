@@ -1,0 +1,45 @@
+---
+title: A Primer on Thermally Activated Delayed Fluorescence (TADF)
+---
+
+The purpose of this primer is to provide a brief overview of the fundamental concepts and principles underlying Thermally Activated Delayed Fluorescence (TADF). TADF is a photophysical phenomenon that has garnered significant attention in the field of organic electronics, particularly in the development of efficient organic light-emitting diodes (OLEDs). This primer aims to elucidate the mechanisms, materials, and applications associated with TADF, offering insights into its potential for advancing optoelectronic technologies.
+
+In the words of Maria von Trapp, "Let's start at the very beginning, a very good place to start." We shall discuss the basic principles of TADF, including the role of singlet and triplet excitons, the importance of molecular design, and the factors influencing TADF efficiency. Additionally, we will explore the current state of research in this area, highlighting key advancements and challenges that researchers face in harnessing TADF for practical applications. But before we delve into the intricacies of TADF, it is essential to establish a foundational understanding of the underlying photophysical processes that govern this phenomenon. By doing so, we can appreciate the significance of TADF in the broader context of organic electronics and its potential to revolutionize the field of optoelectronics.
+
+So we start with Fluorescence and Phosphorescence, which are the two primary mechanisms of light emission in organic materials. Fluorescence occurs when an excited electron returns to its ground state by emitting a photon, typically on a timescale of nanoseconds. In contrast, phosphorescence involves a longer-lived excited state, where the electron undergoes intersystem crossing to a triplet state before returning to the ground state, resulting in delayed emission that can last from microseconds to seconds.
+
+More fundamentally, fluorescence involves the transition from ...
+
+To understand how and why these things happen, we need go back to Quantum Mechanics. 
+
+## Some Quantum Mechanics 
+
+As any introductory course on QM will tell you, a bunch of things:
+
+- Spins can add up to make singlets and triplet states. [Why angular momenta add.]
+- The fermionic wavefunction is anti-symmetric. This is a consequence of the spin-statistics theorem. 
+- The wavefunction can be resolved into spatial and spin parts. But since the overall wave functions must be antisymmetric, only one of the spin and spatial wave functions can be antisymmetric. Thus we can have one of the following two cases [Figure]
+- We thus have a spin selection rule. Crucially, this tells us that l=0 to l=1 transition is spin forbidden.
+- What about the energy of singlets and triplets, which one is higher?
+
+But didn't we just say in our introduction to fluorescence that we were moving across triplet and singlet states? It so happens that we skipped out on SOC. And that SOC is what introduces the mixing between states that allows us transition between them.
+
+### Some words about SOC
+
+## From F to TADF
+
+
+## Candidates for TADF
+
+Now that we understand the physics of it, we need to figure out what our candidates are 
+
+Here is a table of candidates for TADF.
+
+## Some organic chemistry
+
+Just as we did for QM, we should now review over some concepts from organic chemistry. 
+
+## Design Strategies for TADF in Organic Molecules
+
+- Twisted donor-acceptor
+- Multi-resonance 
