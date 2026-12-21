@@ -69,7 +69,7 @@ I am a PhD researcher in computational materials science specializing in first-p
 :::{.column width=10%}
 :::
 :::{.column width=30%}
-<!-- ![](_figs/hugorheinholdchimp.png){.rounded-circle width="100%"} -->
+![](_figs/people/misbah.jpeg){.rounded-circle width="100%"}
 
 :::
 ::::
@@ -97,6 +97,7 @@ I am a PhD researcher in computational materials science specializing in first-p
 
 </p>
 
+## Graduated Students
 
 <p class="small">
 [Naseeb Ullah]{style="font-family:Roboto; font-weight:bold;"}<br>
