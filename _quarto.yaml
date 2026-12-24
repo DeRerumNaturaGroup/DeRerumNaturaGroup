@@ -25,6 +25,8 @@ website:
           text: Registration
       - href: publications.qmd
         text: Publications
+      - href: news.qmd
+        text: News
       - href: people.qmd
         text: People
       - href: about.qmd
